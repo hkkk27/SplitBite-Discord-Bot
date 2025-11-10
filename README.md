@@ -1,6 +1,6 @@
 # 🍽️ SplitBite – Discord Group Food Order Bot
 
-**SplitBite** is a Discord bot created under _Digital Literacy – QIJK Group 17_ that helps students and groups **save money by placing food orders together and splitting the bill fairly**.  
+**SplitBite** is a Discord bot that helps students and groups **save money by placing food orders together and splitting the bill fairly**.  
 The bot automates the process of forming order groups, collecting individual orders, calculating the amount each member pays, and finalizing payments.
 
 ---
